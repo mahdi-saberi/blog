@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>آرشیو نوشته‌ها | وبلاگ مهدی صابری</title>
+  <meta name="description" content="آرشیو نوشته‌های مهدی صابری درباره مهندسی نرم‌افزار، رهبری فنی و فناوری بیمه.">
+  <link rel="canonical" href="https://mahdi-saberi.github.io/blog/archive/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="وبلاگ مهدی صابری">
+  <meta property="og:title" content="آرشیو نوشته‌ها | وبلاگ مهدی صابری">
+  <meta property="og:description" content="آرشیو نوشته‌های مهدی صابری درباره مهندسی نرم‌افزار، رهبری فنی و فناوری بیمه.">
+  <meta property="og:url" content="https://mahdi-saberi.github.io/blog/archive/">
+  <meta property="og:image" content="https://mahdi-saberi.github.io/blog/assets/atrium.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="وبلاگ مهدی صابری" href="../rss.xml">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('blog-theme'); } catch {}
+      const dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : dark ? 'dark' : 'light';
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوا</a>
+
+    <header class="masthead">
+      <div class="shell masthead-inner">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">م</span>
+          <span class="brand-text"><strong>مهدی صابری</strong><span lang="en" dir="ltr">MAHDI SABERI</span></span>
+        </a>
+        <nav class="navigation" aria-label="منوی وبلاگ">
+          <a href="../">خانه</a><a href="../archive/" aria-current="page">نوشته‌ها</a><a href="../about/">درباره من</a>
+        </nav>
+        <div class="masthead-tools">
+          <button class="tool-button search-trigger js-control" type="button" aria-label="جست‌وجوی نوشته‌ها" data-open-search title="جست‌وجو">
+            <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4 4"/></svg><span>جست‌وجو</span>
+          </button>
+          <button class="tool-button theme-toggle js-control" type="button" aria-label="تم تیره" aria-pressed="false" data-theme-toggle title="تم تیره">
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.1A8.8 8.8 0 0 1 8.9 3.5a8.8 8.8 0 1 0 11.6 11.6Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+  <main id="main" tabindex="-1">
+    <section class="shell inner-page archive-page" aria-labelledby="archive-title" data-archive>
+      <header class="page-intro">
+        <h1 id="archive-title">آرشیو نوشته‌ها</h1>
+        <p>یادداشت‌ها را به ترتیب انتشار یا بر اساس موضوع مرور کنید.</p>
+      </header>
+      <div class="filters" aria-label="موضوع نوشته‌ها" role="group" data-topic-controls hidden>
+        <button type="button" class="filter" data-topic="" aria-pressed="true">همه نوشته‌ها</button>
+        <button type="button" class="filter" data-topic="software" aria-pressed="false">مهندسی نرم‌افزار</button><button type="button" class="filter" data-topic="leadership" aria-pressed="false">رهبری فنی</button><button type="button" class="filter" data-topic="insurance" aria-pressed="false">فناوری بیمه</button>
+      </div>
+      <p class="visually-hidden" data-filter-status role="status"></p>
+      <ul class="card-grid" role="list">
+    <li data-post-topic="software">
+      <article class="post-card">
+        <span class="topic-label software">مهندسی نرم‌افزار</span>
+        <h2><a href="../posts/boundaries-before-services/">پیش از ساخت میکروسرویس، مرزها را پیدا کنید</a></h2>
+        <p>چطور مالکیت داده، الگوی تغییر و هزینه هماهنگی را پیش از تقسیم یک سامانه بسنجیم؟</p>
+        <div class="post-meta">
+    <time datetime="2026-12-03">۱۲ آذر ۱۴۰۵</time>
+    <span class="meta-dot" aria-hidden="true"></span>
+    <span>۳ دقیقه مطالعه</span>
+  </div>
+      </article>
+    </li><li data-post-topic="leadership">
+      <article class="post-card">
+        <span class="topic-label leadership">رهبری فنی</span>
+        <h2><a href="../posts/trust-and-metrics/">اعتماد و شاخص‌ها در رهبری تیم فنی</a></h2>
+        <p>چه تصمیم‌هایی را به تیم واگذار کنیم و از چه شاخص‌هایی برای شناخت موانع کار کمک بگیریم؟</p>
+        <div class="post-meta">
+    <time datetime="2026-12-03">۱۲ آذر ۱۴۰۵</time>
+    <span class="meta-dot" aria-hidden="true"></span>
+    <span>۳ دقیقه مطالعه</span>
+  </div>
+      </article>
+    </li><li data-post-topic="insurance">
+      <article class="post-card">
+        <span class="topic-label insurance">فناوری بیمه</span>
+        <h2><a href="../posts/claim-journey/">داشبورد خسارت از اعلام تا پرداخت</a></h2>
+        <p>شاخص زمان رسیدگی وقتی قابل پیگیری است که بتوان از نمای کل صنعت به تاریخچه یک پرونده رسید.</p>
+        <div class="post-meta">
+    <time datetime="2026-12-03">۱۲ آذر ۱۴۰۵</time>
+    <span class="meta-dot" aria-hidden="true"></span>
+    <span>۳ دقیقه مطالعه</span>
+  </div>
+      </article>
+    </li>
+  </ul>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>وبلاگ مهدی صابری</span>
+        <nav aria-label="پیوندهای وبلاگ">
+          <a href="../about/">درباره من</a>
+          <a href="https://github.com/mahdi-saberi" rel="me" lang="en" dir="ltr">GitHub</a>
+          <a href="../rss.xml" lang="en" dir="ltr">RSS</a>
+        </nav>
+      </div>
+    </footer>
+
+    <dialog class="search-dialog" aria-labelledby="search-title" data-search-dialog>
+      <div class="dialog-inner">
+        <div class="dialog-heading">
+          <h2 id="search-title">جست‌وجوی نوشته‌ها</h2>
+          <form method="dialog">
+            <button type="submit" class="tool-button" aria-label="بستن"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+          </form>
+        </div>
+        <form class="search-form" role="search" data-search-form>
+          <label for="search-input" class="visually-hidden">عنوان، موضوع یا کلیدواژه</label>
+          <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4 4"/></svg>
+          <input type="search" id="search-input" name="q" placeholder="عنوان، موضوع یا کلیدواژه…" autocomplete="off" autofocus>
+        </form>
+        <p class="search-status" data-search-status role="status"></p>
+        <ul class="search-results" data-search-results></ul>
+      </div>
+    </dialog>
+</body>
+</html>

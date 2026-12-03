@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>وبلاگ مهدی صابری</title>
+    <link>https://mahdi-saberi.github.io/blog/</link>
+    <atom:link href="https://mahdi-saberi.github.io/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>یادداشت‌هایی درباره تصمیم‌های فنی، کار تیمی و فناوری در صنعت بیمه.</description>
+    <language>fa</language>
+    <item>
+      <title>پیش از ساخت میکروسرویس، مرزها را پیدا کنید</title>
+      <link>https://mahdi-saberi.github.io/blog/posts/boundaries-before-services/</link>
+      <guid>https://mahdi-saberi.github.io/blog/posts/boundaries-before-services/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>چطور مالکیت داده، الگوی تغییر و هزینه هماهنگی را پیش از تقسیم یک سامانه بسنجیم؟</description>
+      <category>مهندسی نرم‌افزار</category>
+    </item>
+    <item>
+      <title>اعتماد و شاخص‌ها در رهبری تیم فنی</title>
+      <link>https://mahdi-saberi.github.io/blog/posts/trust-and-metrics/</link>
+      <guid>https://mahdi-saberi.github.io/blog/posts/trust-and-metrics/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>چه تصمیم‌هایی را به تیم واگذار کنیم و از چه شاخص‌هایی برای شناخت موانع کار کمک بگیریم؟</description>
+      <category>رهبری فنی</category>
+    </item>
+    <item>
+      <title>داشبورد خسارت از اعلام تا پرداخت</title>
+      <link>https://mahdi-saberi.github.io/blog/posts/claim-journey/</link>
+      <guid>https://mahdi-saberi.github.io/blog/posts/claim-journey/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>شاخص زمان رسیدگی وقتی قابل پیگیری است که بتوان از نمای کل صنعت به تاریخچه یک پرونده رسید.</description>
+      <category>فناوری بیمه</category>
+    </item>
+  </channel>
+</rss>
