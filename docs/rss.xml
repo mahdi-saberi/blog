@@ -7,6 +7,22 @@
     <description>یادداشت‌هایی درباره تصمیم‌های فنی، کار تیمی و فناوری در صنعت بیمه.</description>
     <language>fa</language>
     <item>
+      <title>هفت شرکت بیمه و یک بیمه‌نامه شخص ثالث</title>
+      <link>https://mahdi-saberi.github.io/blog/posts/online-car-insurance/</link>
+      <guid>https://mahdi-saberi.github.io/blog/posts/online-car-insurance/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>برای تمدید آنلاین و اقساطی بیمه‌نامه‌ام سراغ هفت شرکت رفتم. حتی از سامانه‌ای که خودم ساخته بودم هم نتونستم خرید کنم.</description>
+      <category>فناوری بیمه</category>
+    </item>
+    <item>
+      <title>گاهی UX زیادی خوب هم دردسر داره</title>
+      <link>https://mahdi-saberi.github.io/blog/posts/stapler-on-enter/</link>
+      <guid>https://mahdi-saberi.github.io/blog/posts/stapler-on-enter/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>روی داشبورد، صف درخواست‌ها کوتاه می‌شد. کنار میز، یک منگنه روی کلید Enter بود. هر دو داشتیم عملکرد یک محصول رو می‌دیدیم.</description>
+      <category>مهندسی نرم‌افزار</category>
+    </item>
+    <item>
       <title>پیش از ساخت میکروسرویس، مرزها را پیدا کنید</title>
       <link>https://mahdi-saberi.github.io/blog/posts/boundaries-before-services/</link>
       <guid>https://mahdi-saberi.github.io/blog/posts/boundaries-before-services/</guid>
