@@ -145,6 +145,7 @@ function cards(posts, root, heading = "h3") {
   return `<ul class="card-grid" role="list">
     ${posts.map((post) => `<li data-post-topic="${post.topic}">
       <article class="post-card">
+        <img class="post-card-image" src="${root}assets/${escape(post.image)}" alt="${escape(post.imageAlt)}" width="${post.imageWidth}" height="${post.imageHeight}" loading="lazy" decoding="async">
         <span class="topic-label ${post.topic}">${escape(post.topicLabel)}</span>
         <${heading}><a href="${root}${post.route}">${escape(post.title)}</a></${heading}>
         <p>${escape(post.description)}</p>

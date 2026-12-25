@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="80" y1="40" x2="1110" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF8F1"/>
+      <stop offset="1" stop-color="#F1E8DB"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="720" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#453B2E" flood-opacity=".08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="30" fill="url(#paper)"/>
+  <circle cx="1026" cy="145" r="102" fill="#E8DED0" opacity=".5"/>
+  <circle cx="1082" cy="104" r="33" fill="#F4DCCF" opacity=".8"/>
+  <path d="M61 77h37" stroke="#8B432E" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="83" fill="#625A50" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">TECHNICAL LEADERSHIP / TEAM PRACTICE</text>
+  <text x="1090" y="83" text-anchor="end" fill="#8B432E" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">TRUST, CONTEXT, FEEDBACK</text>
+  <g filter="url(#shadow)">
+    <rect x="62" y="120" width="1076" height="452" rx="24" fill="#FFFDFA" stroke="#DFD7CB"/>
+  </g>
+
+  <text x="104" y="166" fill="#625A50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">GIVE THE TEAM ROOM TO DECIDE</text>
+  <text x="1095" y="166" text-anchor="end" fill="#8B432E" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">KEEP THE GOAL IN VIEW</text>
+
+  <rect x="100" y="193" width="432" height="329" rx="20" fill="#F7F2E9" stroke="#DFD7CB"/>
+  <rect x="124" y="218" width="384" height="190" rx="15" fill="#FFFDFA" stroke="#E4DBCF"/>
+  <path d="M156 363h316M156 332h316M156 301h316M156 270h316" stroke="#ECE5DB" stroke-width="1.5"/>
+  <path d="M156 367c44-4 57-42 100-34 37 7 47-46 88-42 42 4 56-38 91-54 16-7 26-8 37-10" stroke="#8B432E" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="256" cy="333" r="6" fill="#FFFDFA" stroke="#8B432E" stroke-width="3"/>
+  <circle cx="344" cy="291" r="6" fill="#FFFDFA" stroke="#8B432E" stroke-width="3"/>
+  <circle cx="435" cy="237" r="6" fill="#FFFDFA" stroke="#8B432E" stroke-width="3"/>
+  <text x="145" y="447" fill="#625A50" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">DELIVERY FLOW</text>
+  <text x="145" y="475" fill="#292520" font-family="Arial, sans-serif" font-size="17" font-weight="700">Notice the wait. Ask why.</text>
+  <rect x="560" y="193" width="535" height="146" rx="18" fill="#F7E9E1" stroke="#E5CFC2"/>
+  <rect x="560" y="357" width="535" height="165" rx="18" fill="#EDF0E7" stroke="#D1D9C8"/>
+
+  <circle cx="616" cy="252" r="22" fill="#8B432E"/>
+  <path d="M607 253c3-9 15-9 18 0m-18 7c4 5 14 5 18 0" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="677" cy="252" r="22" fill="#D9B6A7"/>
+  <path d="M668 253c3-9 15-9 18 0m-18 7c4 5 14 5 18 0" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="738" cy="252" r="22" fill="#AAB69B"/>
+  <path d="M729 253c3-9 15-9 18 0m-18 7c4 5 14 5 18 0" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M775 239h267M775 256h190M775 273h229" stroke="#D7BBAE" stroke-width="4" stroke-linecap="round"/>
+  <text x="595" y="310" fill="#78382D" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">SHARE THE GOAL + CONSTRAINTS</text>
+
+  <text x="594" y="393" fill="#4B5A41" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">CHECK THE SYSTEM, NOT THE PERSON</text>
+  <rect x="594" y="413" width="143" height="78" rx="12" fill="#FFFDFA"/>
+  <rect x="751" y="413" width="143" height="78" rx="12" fill="#FFFDFA"/>
+  <rect x="908" y="413" width="143" height="78" rx="12" fill="#FFFDFA"/>
+  <path d="M615 470v-17h10v17m12 0v-31h10v31m12 0v-42h10v42" stroke="#8B432E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M774 434h6l6 12 7-7 7 18 7-10h6l7-8 8 14 8-7 6 4" stroke="#6E7E5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="931" cy="453" r="14" stroke="#365B69" stroke-width="3"/>
+  <path d="M931 445v9l7 4" stroke="#365B69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="665" y="483" fill="#625A50" font-family="Arial, sans-serif" font-size="10" font-weight="700">DELIVERY</text>
+  <text x="822" y="483" fill="#625A50" font-family="Arial, sans-serif" font-size="10" font-weight="700">QUALITY</text>
+  <text x="979" y="483" fill="#625A50" font-family="Arial, sans-serif" font-size="10" font-weight="700">RECOVERY</text>
+
+  <text x="104" y="615" fill="#625A50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">A WEEKLY CHECK-IN:</text>
+  <rect x="288" y="590" width="227" height="42" rx="21" fill="#F3E7DE"/>
+  <circle cx="313" cy="611" r="5" fill="#8B432E"/>
+  <text x="331" y="616" fill="#78382D" font-family="Arial, sans-serif" font-size="13" font-weight="700">WHAT IS BLOCKED?</text>
+  <rect x="529" y="590" width="227" height="42" rx="21" fill="#E5EADD"/>
+  <circle cx="554" cy="611" r="5" fill="#4B5A41"/>
+  <text x="572" y="616" fill="#3D4934" font-family="Arial, sans-serif" font-size="13" font-weight="700">WHO CAN UNBLOCK IT?</text>
+  <rect x="770" y="590" width="254" height="42" rx="21" fill="#E5ECEE"/>
+  <circle cx="795" cy="611" r="5" fill="#365B69"/>
+  <text x="813" y="616" fill="#365B69" font-family="Arial, sans-serif" font-size="13" font-weight="700">DID THE WAIT SHRINK?</text>
+</svg>

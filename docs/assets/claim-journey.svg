@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="80" y1="40" x2="1110" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF8F1"/>
+      <stop offset="1" stop-color="#E8EEF0"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="720" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#453B2E" flood-opacity=".08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="30" fill="url(#paper)"/>
+  <circle cx="1056" cy="145" r="91" fill="#DCE7E9" opacity=".7"/>
+  <circle cx="1094" cy="106" r="34" fill="#D7DFCE" opacity=".8"/>
+  <path d="M61 77h37" stroke="#365B69" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="83" fill="#625A50" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">INSURANCE / CLAIMS OPERATIONS</text>
+  <text x="1090" y="83" text-anchor="end" fill="#365B69" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">FOLLOW THE CLAIM, NOT JUST THE AVERAGE</text>
+  <g filter="url(#shadow)">
+    <rect x="62" y="120" width="1076" height="452" rx="24" fill="#FFFDFA" stroke="#DFD7CB"/>
+  </g>
+  <text x="104" y="166" fill="#625A50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">FROM INDUSTRY VIEW TO ONE CASE</text>
+  <text x="1095" y="166" text-anchor="end" fill="#365B69" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">EVENTS MAKE TIME TRACEABLE</text>
+
+  <rect x="101" y="191" width="994" height="87" rx="16" fill="#F6F2EA" stroke="#DFD7CB"/>
+  <text x="126" y="221" fill="#365B69" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">CLAIM TIMELINE</text>
+  <path d="M163 246h828" stroke="#C8D6D8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M163 246h550" stroke="#365B69" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="163" cy="246" r="9" fill="#365B69"/>
+  <circle cx="438" cy="246" r="9" fill="#365B69"/>
+  <circle cx="713" cy="246" r="9" fill="#365B69"/>
+  <circle cx="988" cy="246" r="9" fill="#FFFDFA" stroke="#9FB5B9" stroke-width="3"/>
+  <text x="163" y="269" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="11">NOTICE</text>
+  <text x="438" y="269" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="11">DOCUMENTS</text>
+  <text x="713" y="269" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="11">ASSESSMENT</text>
+  <text x="988" y="269" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="11">PAYMENT</text>
+
+  <rect x="101" y="300" width="470" height="222" rx="18" fill="#E8EEF0" stroke="#C8D6D8"/>
+  <text x="129" y="337" fill="#365B69" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">COMPARE COHORTS</text>
+  <text x="129" y="366" fill="#292520" font-family="Arial, sans-serif" font-size="19" font-weight="700">Time to settle a claim</text>
+  <path d="M145 466h387M145 435h387M145 404h387" stroke="#D3DFE1" stroke-width="1.5"/>
+  <rect x="176" y="426" width="70" height="40" rx="6" fill="#9CB7BD"/>
+  <rect x="274" y="405" width="70" height="61" rx="6" fill="#6F939C"/>
+  <rect x="372" y="390" width="70" height="76" rx="6" fill="#365B69"/>
+  <path d="m184 415 98-15 98-20 97-25" stroke="#983F30" stroke-width="2.5" stroke-dasharray="5 6"/>
+  <circle cx="282" cy="400" r="5" fill="#983F30"/>
+  <circle cx="380" cy="380" r="5" fill="#983F30"/>
+  <circle cx="477" cy="355" r="5" fill="#983F30"/>
+  <text x="211" y="490" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="10">AUTO</text>
+  <text x="309" y="490" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="10">HOME</text>
+  <text x="407" y="490" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="10">HEALTH</text>
+  <text x="505" y="490" text-anchor="middle" fill="#625A50" font-family="Arial, sans-serif" font-size="10">OTHER</text>
+
+  <path d="M591 410h55" stroke="#983F30" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="m637 403 9 7-9 7" stroke="#983F30" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="617" cy="410" r="22" fill="#F7E9E1"/>
+
+  <rect x="667" y="300" width="428" height="222" rx="18" fill="#FFFDFA" stroke="#DFD7CB"/>
+  <text x="695" y="337" fill="#365B69" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">OPEN THE CASE</text>
+  <rect x="695" y="355" width="372" height="43" rx="10" fill="#F6F2EA"/>
+  <circle cx="719" cy="376" r="9" fill="#4B5A41"/>
+  <path d="m715 376 3 3 5-6" stroke="#FFFDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="739" y="381" fill="#292520" font-family="Arial, sans-serif" font-size="13" font-weight="700">Documents complete</text>
+  <text x="1043" y="381" text-anchor="end" fill="#625A50" font-family="Arial, sans-serif" font-size="11">09:24</text>
+  <rect x="695" y="407" width="372" height="43" rx="10" fill="#F7E9E1"/>
+  <circle cx="719" cy="428" r="9" fill="#983F30"/>
+  <path d="M719 423v6l4 2" stroke="#FFFDF8" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="739" y="433" fill="#292520" font-family="Arial, sans-serif" font-size="13" font-weight="700">Waiting for assessment</text>
+  <text x="1043" y="433" text-anchor="end" fill="#78382D" font-family="Arial, sans-serif" font-size="11">2 days</text>
+  <rect x="695" y="459" width="372" height="43" rx="10" fill="#EDF0E7"/>
+  <circle cx="719" cy="480" r="9" fill="#AAB69B"/>
+  <path d="M715 480h8" stroke="#FFFDF8" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="739" y="485" fill="#292520" font-family="Arial, sans-serif" font-size="13" font-weight="700">Payment not started</text>
+  <text x="1043" y="485" text-anchor="end" fill="#625A50" font-family="Arial, sans-serif" font-size="11">next</text>
+
+  <text x="104" y="615" fill="#625A50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">A USEFUL ALERT SHOWS:</text>
+  <rect x="300" y="590" width="204" height="42" rx="21" fill="#F3E7DE"/>
+  <circle cx="325" cy="611" r="5" fill="#983F30"/>
+  <text x="343" y="616" fill="#78382D" font-family="Arial, sans-serif" font-size="13" font-weight="700">WHY IT FIRED</text>
+  <rect x="518" y="590" width="204" height="42" rx="21" fill="#E5ECEE"/>
+  <circle cx="543" cy="611" r="5" fill="#365B69"/>
+  <text x="561" y="616" fill="#365B69" font-family="Arial, sans-serif" font-size="13" font-weight="700">RELATED EVENTS</text>
+  <rect x="736" y="590" width="256" height="42" rx="21" fill="#E5EADD"/>
+  <circle cx="761" cy="611" r="5" fill="#4B5A41"/>
+  <text x="779" y="616" fill="#3D4934" font-family="Arial, sans-serif" font-size="13" font-weight="700">A FOLLOW-UP OWNER</text>
+</svg>

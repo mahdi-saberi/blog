@@ -10,35 +10,55 @@
       "title": "هفت شرکت بیمه و یک بیمه‌نامه شخص ثالث",
       "description": "برای تمدید آنلاین و اقساطی بیمه‌نامه‌ام سراغ هفت شرکت رفتم. حتی از سامانه‌ای که خودم ساخته بودم هم نتونستم خرید کنم.",
       "date": "2026-12-24",
-      "topic": "insurance"
+      "topic": "insurance",
+      "image": "insurance.webp",
+      "imageAlt": "کارشناس در حال ورود دستی اطلاعات بیمه خودرو در کنار تلفن همراه",
+      "imageWidth": 1122,
+      "imageHeight": 1402
     },
     {
       "slug": "stapler-on-enter",
       "title": "گاهی UX زیادی خوب هم دردسر داره",
       "description": "روی داشبورد، صف درخواست‌ها کوتاه می‌شد. کنار میز، یک منگنه روی کلید Enter بود. هر دو داشتیم عملکرد یک محصول رو می‌دیدیم.",
       "date": "2026-12-24",
-      "topic": "software"
+      "topic": "software",
+      "image": "stapler.webp",
+      "imageAlt": "منگنه‌ای روی کلید Enter و ردیف درخواست‌های تأییدشده روی مانیتور",
+      "imageWidth": 1254,
+      "imageHeight": 1254
     },
     {
       "slug": "boundaries-before-services",
       "title": "پیش از ساخت میکروسرویس، مرزها را پیدا کنید",
       "description": "چطور مالکیت داده، الگوی تغییر و هزینه هماهنگی را پیش از تقسیم یک سامانه بسنجیم؟",
       "date": "2026-12-03",
-      "topic": "software"
+      "topic": "software",
+      "image": "boundaries-before-services.svg",
+      "imageAlt": "مرز ماژول خسارت بر پایه مالکیت داده، قواعد کسب‌وکار و الگوی انتشار",
+      "imageWidth": 1200,
+      "imageHeight": 720
     },
     {
       "slug": "trust-and-metrics",
       "title": "اعتماد و شاخص‌ها در رهبری تیم فنی",
       "description": "چه تصمیم‌هایی را به تیم واگذار کنیم و از چه شاخص‌هایی برای شناخت موانع کار کمک بگیریم؟",
       "date": "2026-12-03",
-      "topic": "leadership"
+      "topic": "leadership",
+      "image": "trust-and-metrics.svg",
+      "imageAlt": "همکاری مدیر و تیم برای رفع موانع در کنار نمودار زمان تحویل، کیفیت و بازیابی",
+      "imageWidth": 1200,
+      "imageHeight": 720
     },
     {
       "slug": "claim-journey",
       "title": "داشبورد خسارت از اعلام تا پرداخت",
       "description": "شاخص زمان رسیدگی وقتی قابل پیگیری است که بتوان از نمای کل صنعت به تاریخچه یک پرونده رسید.",
       "date": "2026-12-03",
-      "topic": "insurance"
+      "topic": "insurance",
+      "image": "claim-journey.svg",
+      "imageAlt": "مسیر پرونده خسارت از اعلام و تکمیل مدارک تا ارزیابی و پرداخت",
+      "imageWidth": 1200,
+      "imageHeight": 720
     }
   ]
 }
