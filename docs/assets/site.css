@@ -371,7 +371,7 @@ a.topic-label:hover { text-decoration: underline; text-underline-offset: 0.22em;
   display: block;
   inline-size: calc(100% + 2.7rem);
   max-inline-size: none;
-  aspect-ratio: 16 / 9;
+  block-size: 12rem;
   margin-block: -1.35rem 1rem;
   margin-inline: -1.35rem;
   border-block-end: 1px solid var(--line);
