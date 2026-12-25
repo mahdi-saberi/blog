@@ -224,6 +224,7 @@ export function aboutPage() {
           <p>اگر به فناوری بیمه علاقه‌مندید، نوشته‌های مرتبط را در <a href="../archive/?topic=insurance">آرشیو فناوری بیمه</a> پیدا می‌کنید.</p>
         </div>
         <a class="button button-outline" href="${site.github}" rel="me">پروفایل گیت‌هاب</a>
+        <a class="button button-outline" href="mailto:mahdi.saberi@gmail.com">mahdi.saberi@gmail.com</a>
       </div>
       <div class="about-visual">
         <img src="../assets/atrium.webp" alt="پلکان و دیوارهای یک بنای بتنی در نور آفتاب" width="1260" height="840">
