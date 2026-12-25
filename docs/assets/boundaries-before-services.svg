@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="70" y1="40" x2="1100" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF8F1"/>
+      <stop offset="1" stop-color="#F1E8DB"/>
+    </linearGradient>
+    <linearGradient id="claim" x1="338" y1="203" x2="749" y2="513" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5EADD"/>
+      <stop offset="1" stop-color="#D2DDC7"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="720" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#453B2E" flood-opacity=".08"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="m1 1 7 4-7 4" stroke="#983F30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" rx="30" fill="url(#paper)"/>
+  <circle cx="1056" cy="145" r="91" fill="#E8DED0" opacity=".55"/>
+  <circle cx="1094" cy="106" r="34" fill="#D7DFCE" opacity=".8"/>
+  <path d="M61 77h37" stroke="#983F30" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="83" fill="#625A50" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">ARCHITECTURE / FIELD NOTES</text>
+  <text x="1090" y="83" text-anchor="end" fill="#625A50" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">START WITH THE BOUNDARIES</text>
+
+  <g filter="url(#shadow)">
+    <rect x="62" y="120" width="1076" height="452" rx="24" fill="#FFFDFA" stroke="#DFD7CB"/>
+  </g>
+
+  <text x="104" y="166" fill="#625A50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">ONE APPLICATION</text>
+  <text x="1095" y="166" text-anchor="end" fill="#4B5A41" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">A BOUNDARY YOU CAN EXPLAIN</text>
+
+  <rect x="101" y="190" width="670" height="365" rx="20" fill="#F6F2EA" stroke="#CFC5B6" stroke-width="1.5"/>
+  <rect x="126" y="215" width="265" height="126" rx="14" fill="url(#claim)" stroke="#738467" stroke-width="2"/>
+  <rect x="411" y="215" width="335" height="126" rx="14" fill="#EDF0E7" stroke="#C4CEB8"/>
+  <rect x="126" y="357" width="265" height="126" rx="14" fill="#F7E9E1" stroke="#DFC6B9"/>
+  <rect x="411" y="357" width="335" height="126" rx="14" fill="#E8EEF0" stroke="#C1D0D4"/>
+
+  <text x="151" y="247" fill="#4B5A41" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">CLAIMS</text>
+  <text x="151" y="282" fill="#292520" font-family="Arial, sans-serif" font-size="21" font-weight="700">Assessment</text>
+  <text x="151" y="308" fill="#625A50" font-family="Arial, sans-serif" font-size="13">owns the claim decision</text>
+  <circle cx="358" cy="278" r="5" fill="#4B5A41"/>
+  <text x="436" y="247" fill="#4B5A41" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">POLICY</text>
+  <text x="436" y="282" fill="#292520" font-family="Arial, sans-serif" font-size="21" font-weight="700">Coverage</text>
+  <text x="436" y="308" fill="#625A50" font-family="Arial, sans-serif" font-size="13">provides policy facts</text>
+  <circle cx="716" cy="278" r="5" fill="#4B5A41"/>
+  <text x="151" y="389" fill="#8B432E" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">RULES</text>
+  <text x="151" y="424" fill="#292520" font-family="Arial, sans-serif" font-size="21" font-weight="700">Shared decisions</text>
+  <text x="151" y="450" fill="#625A50" font-family="Arial, sans-serif" font-size="13">keep one transaction together</text>
+  <text x="436" y="389" fill="#365B69" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">PAYMENTS</text>
+  <text x="436" y="424" fill="#292520" font-family="Arial, sans-serif" font-size="21" font-weight="700">Approved amount</text>
+  <text x="436" y="450" fill="#625A50" font-family="Arial, sans-serif" font-size="13">receives the decision by contract</text>
+
+  <path d="M358 278h53M358 278v142h53M663 341v16" stroke="#A99C8B" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <path d="M358 278h53" stroke="#983F30" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="140" y="500" width="238" height="34" rx="17" fill="#4B5A41"/>
+  <text x="259" y="522" text-anchor="middle" fill="#FFFDF8" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing=".5">CLEAR DATA OWNERSHIP</text>
+
+  <path d="M804 355h69" stroke="#983F30" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="837" cy="355" r="17" fill="#F7E9E1"/>
+  <path d="M830 355h14m-5-5 5 5-5 5" stroke="#983F30" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="884" y="214" width="211" height="116" rx="16" fill="#EDF0E7" stroke="#738467" stroke-width="2"/>
+  <rect x="884" y="352" width="211" height="116" rx="16" fill="#FFFDFA" stroke="#CFC5B6" stroke-width="1.5"/>
+  <rect x="904" y="234" width="36" height="36" rx="10" fill="#4B5A41"/>
+  <path d="M915 252h14m-7-7v14" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round"/>
+  <text x="954" y="253" fill="#4B5A41" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">MODULE</text>
+  <text x="904" y="294" fill="#292520" font-family="Arial, sans-serif" font-size="18" font-weight="700">Claims</text>
+  <text x="904" y="316" fill="#625A50" font-family="Arial, sans-serif" font-size="12">one owner, clear contract</text>
+  <rect x="904" y="372" width="36" height="36" rx="10" fill="#F1E7DB"/>
+  <path d="M913 390h18m-9-9v18" stroke="#983F30" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="954" y="391" fill="#625A50" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">LATER, IF NEEDED</text>
+  <text x="904" y="432" fill="#292520" font-family="Arial, sans-serif" font-size="18" font-weight="700">Independent service</text>
+  <text x="904" y="454" fill="#625A50" font-family="Arial, sans-serif" font-size="12">only when the case is proven</text>
+
+  <text x="104" y="615" fill="#625A50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">TEST THE SEAM:</text>
+  <rect x="235" y="590" width="202" height="42" rx="21" fill="#E5EADD"/>
+  <circle cx="260" cy="611" r="5" fill="#4B5A41"/>
+  <text x="278" y="616" fill="#3D4934" font-family="Arial, sans-serif" font-size="13" font-weight="700">DATA OWNERSHIP</text>
+  <rect x="451" y="590" width="202" height="42" rx="21" fill="#F3E7DE"/>
+  <circle cx="476" cy="611" r="5" fill="#983F30"/>
+  <text x="494" y="616" fill="#78382D" font-family="Arial, sans-serif" font-size="13" font-weight="700">BUSINESS RULES</text>
+  <rect x="667" y="590" width="202" height="42" rx="21" fill="#E5ECEE"/>
+  <circle cx="692" cy="611" r="5" fill="#365B69"/>
+  <text x="710" y="616" fill="#365B69" font-family="Arial, sans-serif" font-size="13" font-weight="700">RELEASE PATTERN</text>
+  <path d="M914 611h181" stroke="#D7CCBC" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="1101" cy="611" r="5" fill="#983F30"/>
+</svg>
